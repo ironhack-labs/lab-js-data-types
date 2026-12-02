@@ -8,25 +8,28 @@ const s4 = "bread";
 const s5 = "and";
 
 // Concatenate the string variables into one new string
-
+const concatenatedString = (`${s1} ${s2} ${s3} ${s4} ${s5} ${s3} ${s2} ${s1} ${s4}`)
 
 // Print out the concatenated string
 
-
+//Fred fed Ted bread and Ted fed Fred bread
+console.log(concatenatedString)
 
 
 /*******************************************
     Iteration 1.2 | Camel Tail
-*******************************************/
+// *******************************************/
 const part1 = "java";
 const part2 = "script";
 
 // Convert the last letter of part1 and part2 to uppercase and concatenate the strings
-
+const camelTail1 = part1.slice(0, -1) + part1[part1.length-1].toUpperCase()
+const camelTail2 = part2.slice(0, -1) + part2[part2.length-1].toUpperCase()
+const result = camelTail1 + camelTail2
 
 // Print the cameLtaiL-formatted string
 
-
+console.log(result)
 
 
 /*******************************************
@@ -35,22 +38,25 @@ const part2 = "script";
 const billTotal = 84;
 
 // Calculate the tip (15% of the bill total)
-
+const tip = billTotal * 0.15
 
 // Print out the tipAmount
 
-
+console.log(tip)
 
 
 /*******************************************
     Iteration 2.2 | Generate Random Number
 *******************************************/
 
-// Generate a random integer between 1 and 10 (inclusive)
 
+function randomNumber() {
+    const num = Math.floor(Math.random() * 10) + 1
+    return num
+}
 
 // Print the generated random number
-
+console.log(randomNumber())
 
 
 /*******************************************
@@ -62,15 +68,26 @@ const b = false;
 
 // Try and guess the output of the below expressions first and write your answers down:
 const expression1 = a && b;
-
+//answer: false
 const expression2 = a || b;
-
+//answer: true
 const expression3 = !a && b;
-
+//answer: false
 const expression4 = !(a && b);
-
+//answer: true
 const expression5 = !a || !b;
-
+//answer: true
 const expression6 = !(a || b);
+//answer: false
+const expression7 = a && a;//answer:
+//answer: true
 
-const expression7 = a && a;
+console.log(
+    expression1,
+    expression2,
+    expression3,
+    expression4,
+    expression5,
+    expression6,
+    expression7
+)
